@@ -1,0 +1,6 @@
+[package]
+name = "p2076_process_restricted_friend_requests"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
