@@ -1,0 +1,6 @@
+[package]
+name = "p4006_count_valid_prefixes"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
