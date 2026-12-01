@@ -1,0 +1,6 @@
+[package]
+name = "p4010_maximize_pair_strength_using_gcd"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
