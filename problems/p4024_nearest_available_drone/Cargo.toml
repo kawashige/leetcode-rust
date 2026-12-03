@@ -1,0 +1,6 @@
+[package]
+name = "p4024_nearest_available_drone"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
