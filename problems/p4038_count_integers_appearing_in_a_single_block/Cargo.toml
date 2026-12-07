@@ -1,0 +1,6 @@
+[package]
+name = "p4038_count_integers_appearing_in_a_single_block"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
