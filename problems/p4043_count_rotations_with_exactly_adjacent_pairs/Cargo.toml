@@ -1,0 +1,6 @@
+[package]
+name = "p4043_count_rotations_with_exactly_adjacent_pairs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
