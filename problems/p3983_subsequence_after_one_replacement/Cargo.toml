@@ -1,0 +1,6 @@
+[package]
+name = "p3983_subsequence_after_one_replacement"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
