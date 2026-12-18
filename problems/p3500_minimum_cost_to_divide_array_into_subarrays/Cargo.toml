@@ -1,0 +1,6 @@
+[package]
+name = "p3500_minimum_cost_to_divide_array_into_subarrays"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
