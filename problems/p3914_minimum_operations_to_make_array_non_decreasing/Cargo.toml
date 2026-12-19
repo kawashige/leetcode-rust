@@ -1,0 +1,6 @@
+[package]
+name = "p3914_minimum_operations_to_make_array_non_decreasing"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
