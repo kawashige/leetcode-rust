@@ -1,0 +1,6 @@
+[package]
+name = "p2060_check_if_an_original_string_exists_given_two_encoded_strings"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
