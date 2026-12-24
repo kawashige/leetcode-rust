@@ -1,0 +1,6 @@
+[package]
+name = "p4070_minimum_rotations_to_dial_a_number_i"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
