@@ -1,0 +1,6 @@
+[package]
+name = "p3530_maximum_profit_from_valid_topological_order_in_dag"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
