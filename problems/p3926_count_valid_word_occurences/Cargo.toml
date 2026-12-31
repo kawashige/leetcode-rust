@@ -1,0 +1,6 @@
+[package]
+name = "p3926_count_valid_word_occurences"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
